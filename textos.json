@@ -1,0 +1,787 @@
+{
+  "UI_LXCC_name": {
+    "EN": "LX Companion Command Split-Screen + Gamepad",
+    "ES": "LX Companion Command Split-Screen + Gamepad",
+    "RU": "LX Companion Command Split-Screen + Gamepad"
+  },
+  "UI_LXCC_desc": {
+    "EN": "Every player on the screen has their own squad. Open the wheel from the gestures wheel (D-pad down, or Q) or with the key below.",
+    "ES": "Cada jugador de la pantalla tiene su propia cuadrilla. La rueda se abre desde la de gestos (cruceta abajo, o Q) o con la tecla de abajo.",
+    "RU": "У каждого игрока на экране свой отряд. Колесо открывается из колеса жестов (крестовина вниз или Q) либо клавишей ниже."
+  },
+  "UI_LXCC_opt_shared": {
+    "EN": "Share base and market money",
+    "ES": "Compartir la base y el dinero del mercado",
+    "RU": "Общая база и деньги рынка"
+  },
+  "UI_LXCC_opt_shared_tip": {
+    "EN": "One base and one black market account for everybody on this screen. Off: each character has their own.",
+    "ES": "Una sola base y una sola cuenta del mercado negro para todos los de la pantalla. Apagado: cada personaje tiene lo suyo.",
+    "RU": "Одна база и один счёт чёрного рынка на всех игроков этого экрана. Выключено: у каждого персонажа своё."
+  },
+  "UI_LXCC_opt_seats": {
+    "EN": "Recruits leave seats for players",
+    "ES": "Los reclutas dejan asiento a los jugadores",
+    "RU": "Рекруты оставляют места игрокам"
+  },
+  "UI_LXCC_opt_seats_tip": {
+    "EN": "If another player is on foot next to the car, recruits do not take the last seats.",
+    "ES": "Si otro jugador está a pie al lado del auto, los reclutas no ocupan los últimos asientos.",
+    "RU": "Если рядом с машиной есть другой игрок, рекруты не занимают последние места."
+  },
+  "UI_LXCC_opt_hud": {
+    "EN": "CC button on screen",
+    "ES": "Botón CC en pantalla",
+    "RU": "Кнопка CC на экране"
+  },
+  "UI_LXCC_opt_hud_tip": {
+    "EN": "Only for whoever plays with the mouse, inside their part of the screen.",
+    "ES": "Solo para quien juega con mouse, dentro de su parte de la pantalla.",
+    "RU": "Только для того, кто играет мышью, в его части экрана."
+  },
+  "UI_LXCC_opt_classic": {
+    "EN": "Original window when playing alone",
+    "ES": "Ventana original si jugás en solitario",
+    "RU": "Оригинальное окно в одиночной игре"
+  },
+  "UI_LXCC_opt_classic_tip": {
+    "EN": "Uses the 960x650 window of Companion Command. Only with mouse, one player and enough screen.",
+    "ES": "Usa la ventana de 960x650 de Companion Command. Solo con mouse, un jugador y pantalla suficiente.",
+    "RU": "Использует окно Companion Command 960x650. Только с мышью, для одного игрока и при достаточном экране."
+  },
+  "UI_LXCC_opt_log": {
+    "EN": "Diagnostic log",
+    "ES": "Registro de diagnóstico",
+    "RU": "Журнал диагностики"
+  },
+  "UI_LXCC_opt_log_tip": {
+    "EN": "Writes what every recruit does to console.txt, like the original. Costs some performance.",
+    "ES": "Escribe en console.txt lo que hace cada recluta, como el original. Cuesta algo de rendimiento.",
+    "RU": "Записывает действия рекрутов в console.txt, как в оригинале. Немного снижает производительность."
+  },
+  "UI_LXCC_opt_key": {
+    "EN": "Open the wheel",
+    "ES": "Abrir la rueda",
+    "RU": "Открыть колесо"
+  },
+  "UI_LXCC_opt_key_tip": {
+    "EN": "For player 1 with a keyboard. With the window open, it closes it.",
+    "ES": "Para el jugador 1 con teclado. Con la ventana abierta, la cierra.",
+    "RU": "Для игрока 1 с клавиатурой. Если окно открыто, закрывает его."
+  },
+  "UI_LXCC_no_target": {
+    "EN": "LX Companion Command: Companion Command is not active, so nothing was changed.",
+    "ES": "LX Companion Command: Companion Command no está activo, así que no se cambió nada.",
+    "RU": "LX Companion Command: мод Companion Command не включён, ничего не изменено."
+  },
+  "UI_LXCC_not_loaded": {
+    "EN": "LX Companion Command: Companion Command or Bandits did not finish loading. See console.txt.",
+    "ES": "LX Companion Command: Companion Command o Bandits no terminaron de cargar. Mirá console.txt.",
+    "RU": "LX Companion Command: Companion Command или Bandits не загрузились полностью. См. console.txt."
+  },
+  "UI_LXCC_all_stay_done": {
+    "EN": "%1 recruits are holding their ground.",
+    "ES": "%1 reclutas se quedan donde están.",
+    "RU": "%1 рекр. остаются на месте."
+  },
+  "UI_LXCC_all_follow_done": {
+    "EN": "%1 recruits are following you.",
+    "ES": "%1 reclutas te siguen.",
+    "RU": "%1 рекр. идут за вами."
+  },
+  "UI_LXCC_stay_done": {
+    "EN": "%1 stays here.",
+    "ES": "%1 se queda acá.",
+    "RU": "%1 остаётся здесь."
+  },
+  "UI_LXCC_follow_done": {
+    "EN": "%1 is following you.",
+    "ES": "%1 te sigue.",
+    "RU": "%1 идёт за вами."
+  },
+  "UI_LXCC_died": {
+    "EN": "%1 is dead.",
+    "ES": "Murió %1.",
+    "RU": "%1: погиб."
+  },
+  "UI_LXCC_deposited": {
+    "EN": "%1 bills deposited: +$%2",
+    "ES": "Depositaste %1 billetes: +$%2",
+    "RU": "Внесено купюр: %1, +$%2"
+  },
+  "UI_LXCC_sold_out": {
+    "EN": "Sold out.",
+    "ES": "No queda ninguno.",
+    "RU": "Распродано."
+  },
+  "UI_LXCC_no_money": {
+    "EN": "You need $%1 more.",
+    "ES": "Te faltan $%1.",
+    "RU": "Не хватает $%1."
+  },
+  "UI_LXCC_not_in_build": {
+    "EN": "This item does not exist in this version of the game.",
+    "ES": "Ese objeto no existe en esta versión del juego.",
+    "RU": "Этого предмета нет в этой версии игры."
+  },
+  "UI_LXCC_bought": {
+    "EN": "Bought %1 for $%2.",
+    "ES": "Compraste %1 por $%2.",
+    "RU": "Куплено: %1 за $%2."
+  },
+  "UI_LXCC_on_floor": {
+    "EN": "It did not fit, it is on the floor.",
+    "ES": "No entraba, quedó en el piso.",
+    "RU": "Не поместилось, лежит на земле."
+  },
+  "UI_LXCC_stock_full": {
+    "EN": "The market does not want any more of these.",
+    "ES": "El mercado ya tiene demasiados de estos.",
+    "RU": "Рынку больше таких не нужно."
+  },
+  "UI_LXCC_none_to_sell": {
+    "EN": "You have none to sell. Favorites and what you hold do not count.",
+    "ES": "No tenés ninguno para vender. Los favoritos y lo que llevás en la mano no cuentan.",
+    "RU": "Нечего продавать. Избранное и то, что в руках, не считается."
+  },
+  "UI_LXCC_sold": {
+    "EN": "Sold %1 for $%2.",
+    "ES": "Vendiste %1 por $%2.",
+    "RU": "Продано: %1 за $%2."
+  },
+  "UI_LXCC_too_far": {
+    "EN": "too far away",
+    "ES": "muy lejos",
+    "RU": "слишком далеко"
+  },
+  "UI_LXCC_received": {
+    "EN": "%2 gave you %1.",
+    "ES": "%2 te dio %1.",
+    "RU": "%2 передаёт вам: %1."
+  },
+  "UI_LXCC_given": {
+    "EN": "You gave %1 to %2.",
+    "ES": "Le diste %1 a %2.",
+    "RU": "Вы отдали: %1 (кому: %2)."
+  },
+  "UI_LXCC_taken": {
+    "EN": "You took %1 from %2.",
+    "ES": "Tomaste %1 de %2.",
+    "RU": "Вы взяли %1 у %2."
+  },
+  "UI_LXCC_moved": {
+    "EN": "%1 x %2 moved.",
+    "ES": "Pasaste %1 x %2.",
+    "RU": "Передано: %1 x %2."
+  },
+  "UI_LXCC_favorite": {
+    "EN": "It is a favorite: unmark it first.",
+    "ES": "Es un favorito: sacale la marca primero.",
+    "RU": "Это избранное: сначала снимите отметку."
+  },
+  "UI_LXCC_other_group": {
+    "EN": "This recruit belongs to another squad.",
+    "ES": "Ese recluta es de otra cuadrilla.",
+    "RU": "Этот рекрут из другого отряда."
+  },
+  "UI_LXCC_in_hand": {
+    "EN": "In hand",
+    "ES": "En la mano",
+    "RU": "В руках"
+  },
+  "UI_LXCC_worn": {
+    "EN": "Worn",
+    "ES": "Puesto",
+    "RU": "Надето"
+  },
+  "UI_LXCC_attached": {
+    "EN": "Attached",
+    "ES": "Colgado",
+    "RU": "На поясе"
+  },
+  "UI_LXCC_barricaded": {
+    "EN": "Windows and doors barricaded: %1.",
+    "ES": "Ventanas y puertas con barricada nueva: %1.",
+    "RU": "Забаррикадировано окон и дверей: %1."
+  },
+  "UI_LXCC_barricades_ok": {
+    "EN": "Everything was already barricaded (%1 checked).",
+    "ES": "Ya estaba todo con barricadas (%1 revisadas).",
+    "RU": "Всё уже забаррикадировано (проверено: %1)."
+  },
+  "UI_LXCC_unbarricaded": {
+    "EN": "Barricades removed: %1.",
+    "ES": "Barricadas quitadas: %1.",
+    "RU": "Снято баррикад: %1."
+  },
+  "UI_LXCC_escort_missing": {
+    "EN": "The contact never showed up. The contract is off the list.",
+    "ES": "El contacto nunca apareció. El contrato salió de la lista.",
+    "RU": "Связной так и не появился. Контракт снят."
+  },
+  "UI_LXCC_escort_died": {
+    "EN": "Your contact died. The contract is lost.",
+    "ES": "Murió tu contacto. Perdiste el contrato.",
+    "RU": "Ваш связной погиб. Контракт провален."
+  },
+  "UI_LXCC_abandoned": {
+    "EN": "Contract dropped.",
+    "ES": "Dejaste el contrato.",
+    "RU": "Вы отказались от контракта."
+  },
+  "UI_LXCC_page_error": {
+    "EN": "This page failed. Details in console.txt.",
+    "ES": "Esta página falló. El detalle está en console.txt.",
+    "RU": "Ошибка страницы. Подробности в console.txt."
+  },
+  "UI_LXCC_again": {
+    "EN": "Press again to confirm.",
+    "ES": "Apretá de nuevo para confirmar.",
+    "RU": "Нажмите ещё раз для подтверждения."
+  },
+  "UI_LXCC_hint_a": {
+    "EN": "Choose",
+    "ES": "Elegir",
+    "RU": "Выбрать"
+  },
+  "UI_LXCC_hint_open": {
+    "EN": "Open",
+    "ES": "Abrir",
+    "RU": "Открыть"
+  },
+  "UI_LXCC_hint_back": {
+    "EN": "Back",
+    "ES": "Volver",
+    "RU": "Назад"
+  },
+  "UI_LXCC_hint_close": {
+    "EN": "Close",
+    "ES": "Cerrar",
+    "RU": "Закрыть"
+  },
+  "UI_LXCC_hint_tabs": {
+    "EN": "Tabs",
+    "ES": "Solapas",
+    "RU": "Вкладки"
+  },
+  "UI_LXCC_hint_follow": {
+    "EN": "Follow me",
+    "ES": "Seguime",
+    "RU": "За мной"
+  },
+  "UI_LXCC_hint_stay": {
+    "EN": "Stay here",
+    "ES": "Quedate acá",
+    "RU": "Стой здесь"
+  },
+  "UI_LXCC_hint_recruit": {
+    "EN": "Recruit",
+    "ES": "Reclutar",
+    "RU": "Нанять"
+  },
+  "UI_LXCC_hint_give": {
+    "EN": "Give",
+    "ES": "Dar",
+    "RU": "Отдать"
+  },
+  "UI_LXCC_hint_take": {
+    "EN": "Take",
+    "ES": "Sacar",
+    "RU": "Взять"
+  },
+  "UI_LXCC_hint_all": {
+    "EN": "All",
+    "ES": "Todos",
+    "RU": "Все"
+  },
+  "UI_LXCC_hint_mine": {
+    "EN": "Yours",
+    "ES": "Lo tuyo",
+    "RU": "Ваше"
+  },
+  "UI_LXCC_hint_theirs": {
+    "EN": "Theirs",
+    "ES": "Lo suyo",
+    "RU": "Его вещи"
+  },
+  "UI_LXCC_hint_abandon": {
+    "EN": "Drop",
+    "ES": "Dejar",
+    "RU": "Отказаться"
+  },
+  "UI_LXCC_hint_sell": {
+    "EN": "Sell",
+    "ES": "Vender",
+    "RU": "Продать"
+  },
+  "UI_LXCC_hint_raise": {
+    "EN": "Raise",
+    "ES": "Subir",
+    "RU": "Улучшить"
+  },
+  "UI_LXCC_hint_mouse": {
+    "EN": "Click: choose. Right click: second action. Shift+click: all of them.",
+    "ES": "Clic: elegir. Clic derecho: la otra acción. Shift+clic: todos los iguales.",
+    "RU": "Клик: выбрать. Правый клик: второе действие. Shift+клик: все такие же."
+  },
+  "UI_LXCC_here": {
+    "EN": "right here",
+    "ES": "acá mismo",
+    "RU": "прямо здесь"
+  },
+  "UI_LXCC_away": {
+    "EN": "%1 tiles %2",
+    "ES": "a %1 casillas, al %2",
+    "RU": "%1 кл., %2"
+  },
+  "UI_LXCC_dir_E": {
+    "EN": "east",
+    "ES": "este",
+    "RU": "восток"
+  },
+  "UI_LXCC_dir_SE": {
+    "EN": "southeast",
+    "ES": "sudeste",
+    "RU": "юго-восток"
+  },
+  "UI_LXCC_dir_S": {
+    "EN": "south",
+    "ES": "sur",
+    "RU": "юг"
+  },
+  "UI_LXCC_dir_SW": {
+    "EN": "southwest",
+    "ES": "sudoeste",
+    "RU": "юго-запад"
+  },
+  "UI_LXCC_dir_W": {
+    "EN": "west",
+    "ES": "oeste",
+    "RU": "запад"
+  },
+  "UI_LXCC_dir_NW": {
+    "EN": "northwest",
+    "ES": "noroeste",
+    "RU": "северо-запад"
+  },
+  "UI_LXCC_dir_N": {
+    "EN": "north",
+    "ES": "norte",
+    "RU": "север"
+  },
+  "UI_LXCC_dir_NE": {
+    "EN": "northeast",
+    "ES": "noreste",
+    "RU": "северо-восток"
+  },
+  "UI_LXCC_far_off": {
+    "EN": "Out of sight",
+    "ES": "Fuera de la vista",
+    "RU": "Вне видимости"
+  },
+  "UI_LXCC_out_of_reach": {
+    "EN": "That recruit is too far away right now.",
+    "ES": "Ese recluta ahora está muy lejos.",
+    "RU": "Этот рекрут сейчас слишком далеко."
+  },
+  "UI_LXCC_nobody_near": {
+    "EN": "nobody nearby",
+    "ES": "nadie cerca",
+    "RU": "никого рядом"
+  },
+  "UI_LXCC_recruit_near_tip": {
+    "EN": "The closest friendly or neutral survivor, within 5 tiles and on your floor.",
+    "ES": "El sobreviviente amistoso o neutral más cercano, a 5 casillas o menos y en tu mismo piso.",
+    "RU": "Ближайший дружелюбный или нейтральный выживший, до 5 клеток и на вашем этаже."
+  },
+  "UI_LXCC_member_tip": {
+    "EN": "%1. %2. Health %3%%, %4.",
+    "ES": "%1. %2. Salud %3%%, %4.",
+    "RU": "%1. %2. Здоровье %3%%, %4."
+  },
+  "UI_LXCC_all_follow": {
+    "EN": "EVERYBODY FOLLOW ME",
+    "ES": "QUE ME SIGAN TODOS",
+    "RU": "ВСЕ ЗА МНОЙ"
+  },
+  "UI_LXCC_all_follow_tip": {
+    "EN": "Your whole squad leaves what it is doing and comes with you, guards too.",
+    "ES": "Toda tu cuadrilla deja lo que está haciendo y va con vos, también los guardias.",
+    "RU": "Весь отряд бросает дела и идёт за вами, включая охранников."
+  },
+  "UI_LXCC_all_stay": {
+    "EN": "EVERYBODY STAY HERE",
+    "ES": "QUE SE QUEDEN TODOS ACÁ",
+    "RU": "ВСЕМ СТОЯТЬ ЗДЕСЬ"
+  },
+  "UI_LXCC_all_stay_tip": {
+    "EN": "Each one holds the spot where they are now and defends it.",
+    "ES": "Cada uno se queda donde está ahora y lo defiende.",
+    "RU": "Каждый остаётся на своём месте и защищает его."
+  },
+  "UI_LXCC_recruit": {
+    "EN": "Recruit",
+    "ES": "Recluta",
+    "RU": "Рекрут"
+  },
+  "UI_LXCC_recruit_tip": {
+    "EN": "Left and right: switch recruit.",
+    "ES": "Izquierda y derecha: cambiar de recluta.",
+    "RU": "Влево и вправо: сменить рекрута."
+  },
+  "UI_LXCC_order": {
+    "EN": "ORDER",
+    "ES": "ORDEN",
+    "RU": "ПРИКАЗ"
+  },
+  "UI_LXCC_order_follow": {
+    "EN": "Following you",
+    "ES": "Te sigue",
+    "RU": "Идёт за вами"
+  },
+  "UI_LXCC_order_stay": {
+    "EN": "Staying put",
+    "ES": "Se queda en el lugar",
+    "RU": "Стоит на месте"
+  },
+  "UI_LXCC_order_post": {
+    "EN": "On a guard post",
+    "ES": "En su puesto de guardia",
+    "RU": "На посту"
+  },
+  "UI_LXCC_order_follow_tip": {
+    "EN": "Follows you, fights, loots and heals on their own. Press to tell them to stay here.",
+    "ES": "Te sigue, pelea, junta cosas y cura por su cuenta. Apretá para que se quede acá.",
+    "RU": "Идёт за вами, сражается, собирает вещи и лечит сам. Нажмите, чтобы оставить его здесь."
+  },
+  "UI_LXCC_order_stay_tip": {
+    "EN": "Holds the spot and defends it. Press so they follow you again.",
+    "ES": "Cuida el lugar y lo defiende. Apretá para que te siga otra vez.",
+    "RU": "Держит позицию и защищает её. Нажмите, чтобы он снова шёл за вами."
+  },
+  "UI_LXCC_role_soldier": {
+    "EN": "Soldier: fights first.",
+    "ES": "Soldado: lo primero es pelear.",
+    "RU": "Солдат: в первую очередь сражается."
+  },
+  "UI_LXCC_role_medic": {
+    "EN": "Medic: heals you and the squad if carrying medical supplies.",
+    "ES": "Médico: te cura a vos y a la cuadrilla si lleva suministros médicos.",
+    "RU": "Медик: лечит вас и отряд, если есть медикаменты."
+  },
+  "UI_LXCC_role_scavenger": {
+    "EN": "Scavenger: looks for loot farther away.",
+    "ES": "Recolector: busca cosas más lejos.",
+    "RU": "Добытчик: ищет добычу дальше."
+  },
+  "UI_LXCC_role_guard": {
+    "EN": "Guard: watches the base or their post.",
+    "ES": "Guardia: cuida la base o su puesto.",
+    "RU": "Охранник: стережёт базу или свой пост."
+  },
+  "UI_LXCC_loot_tip": {
+    "EN": "What they pick up from furniture on their own. They do not touch what is inside your base.",
+    "ES": "Lo que junta solo de los muebles. No toca lo que está dentro de tu base.",
+    "RU": "Что он сам берёт из мебели. Вещи внутри вашей базы не трогает."
+  },
+  "UI_LXCC_combat_tip": {
+    "EN": "Which weapons they use. Mixed: picks by distance and ammo.",
+    "ES": "Qué armas usa. Mixto: elige según la distancia y la munición.",
+    "RU": "Какое оружие использует. Смешанный: по дистанции и патронам."
+  },
+  "UI_LXCC_points": {
+    "EN": "%1 points",
+    "ES": "%1 puntos",
+    "RU": "очков: %1"
+  },
+  "UI_LXCC_post_tip": {
+    "EN": "The chosen recruit guards the spot where you are standing. You need a base first.",
+    "ES": "El recluta elegido cuida el lugar donde estás parado. Primero hace falta una base.",
+    "RU": "Выбранный рекрут охраняет место, где вы стоите. Сначала нужна база."
+  },
+  "UI_LXCC_name_tip": {
+    "EN": "Up to 24 letters. With a gamepad the on-screen keyboard opens.",
+    "ES": "Hasta 24 letras. Con mando se abre el teclado en pantalla.",
+    "RU": "До 24 букв. С геймпадом откроется экранная клавиатура."
+  },
+  "UI_LXCC_name_ask": {
+    "EN": "New nickname for %1",
+    "ES": "Nuevo apodo para %1",
+    "RU": "Новое прозвище для %1"
+  },
+  "UI_LXCC_keyboard_busy": {
+    "EN": "The other player is using the on-screen keyboard.",
+    "ES": "El otro jugador está usando el teclado en pantalla.",
+    "RU": "Экранной клавиатурой пользуется другой игрок."
+  },
+  "UI_LXCC_dismiss_tip": {
+    "EN": "Leaves your squad and goes their own way, with everything they carry.",
+    "ES": "Deja tu cuadrilla y se va por su lado, con todo lo que lleva.",
+    "RU": "Покидает отряд и уходит со всем, что несёт."
+  },
+  "UI_LXCC_health": {
+    "EN": "Health",
+    "ES": "Salud",
+    "RU": "Здоровье"
+  },
+  "UI_LXCC_doing": {
+    "EN": "Doing now",
+    "ES": "Qué hace ahora",
+    "RU": "Сейчас"
+  },
+  "UI_LXCC_rank": {
+    "EN": "Experience",
+    "ES": "Experiencia",
+    "RU": "Опыт"
+  },
+  "UI_LXCC_kills": {
+    "EN": "%1 kills",
+    "ES": "%1 bajas",
+    "RU": "убийств: %1"
+  },
+  "UI_LXCC_weapon_1": {
+    "EN": "Main weapon",
+    "ES": "Arma principal",
+    "RU": "Основное оружие"
+  },
+  "UI_LXCC_weapon_2": {
+    "EN": "Second weapon",
+    "ES": "Segunda arma",
+    "RU": "Второе оружие"
+  },
+  "UI_LXCC_weapon_3": {
+    "EN": "Melee weapon",
+    "ES": "Arma de mano",
+    "RU": "Ближний бой"
+  },
+  "UI_LXCC_weapon_bullets": {
+    "EN": "%1, %2 rounds",
+    "ES": "%1, %2 balas",
+    "RU": "%1, патронов: %2"
+  },
+  "UI_LXCC_meds": {
+    "EN": "Medical supplies",
+    "ES": "Medicinas",
+    "RU": "Медикаменты"
+  },
+  "UI_LXCC_show": {
+    "EN": "Show",
+    "ES": "Mostrar",
+    "RU": "Показать"
+  },
+  "UI_LXCC_show_tip": {
+    "EN": "Left and right: see only one kind of item.",
+    "ES": "Izquierda y derecha: ver un solo tipo de objeto.",
+    "RU": "Влево и вправо: показать один вид предметов."
+  },
+  "UI_LXCC_kind_literature": {
+    "EN": "Books",
+    "ES": "Libros",
+    "RU": "Книги"
+  },
+  "UI_LXCC_kind_other": {
+    "EN": "Everything else",
+    "ES": "Lo demás",
+    "RU": "Остальное"
+  },
+  "UI_LXCC_nothing": {
+    "EN": "Nothing here.",
+    "ES": "No hay nada.",
+    "RU": "Здесь пусто."
+  },
+  "UI_LXCC_side_mine_tip": {
+    "EN": "What you carry, backpacks included. Press to see what the recruit carries.",
+    "ES": "Lo que llevás vos, también en las mochilas. Apretá para ver lo que lleva el recluta.",
+    "RU": "Ваши вещи, включая рюкзаки. Нажмите, чтобы увидеть вещи рекрута."
+  },
+  "UI_LXCC_side_theirs_tip": {
+    "EN": "What the recruit carries or wears. Press to go back to yours.",
+    "ES": "Lo que el recluta lleva o tiene puesto. Apretá para volver a lo tuyo.",
+    "RU": "Вещи рекрута. Нажмите, чтобы вернуться к своим."
+  },
+  "UI_LXCC_base_shared": {
+    "EN": "Shared by everybody on this screen.",
+    "ES": "La comparten todos los de la pantalla.",
+    "RU": "Общая для всех на этом экране."
+  },
+  "UI_LXCC_base_set_tip": {
+    "EN": "The place where you are standing becomes the center.",
+    "ES": "El lugar donde estás parado pasa a ser el centro.",
+    "RU": "Центром станет место, где вы стоите."
+  },
+  "UI_LXCC_base_move_tip": {
+    "EN": "Moves the center to where you are standing. Guard posts stay.",
+    "ES": "Muda el centro a donde estás parado. Los puestos de guardia quedan.",
+    "RU": "Переносит центр туда, где вы стоите. Посты остаются."
+  },
+  "UI_LXCC_base_remove_tip": {
+    "EN": "Nothing in the building changes, recruits just stop treating it as home.",
+    "ES": "En el edificio no cambia nada: los reclutas dejan de tratarlo como casa.",
+    "RU": "Здание не меняется, рекруты просто перестают считать его домом."
+  },
+  "UI_LXCC_radius_tip": {
+    "EN": "Inside this radius recruits defend, rest and do not loot.",
+    "ES": "Dentro de ese radio los reclutas defienden, descansan y no saquean.",
+    "RU": "В этом радиусе рекруты защищают, отдыхают и не собирают вещи."
+  },
+  "UI_LXCC_no_posts": {
+    "EN": "There are no guard posts.",
+    "ES": "No hay puestos de guardia.",
+    "RU": "Постов нет."
+  },
+  "UI_LXCC_barricade_tip": {
+    "EN": "One plank on each window and outside door in the radius, on the floor of the base. It uses up none of your planks.",
+    "ES": "Una tabla en cada ventana y puerta del radio, en el piso de la base. No gasta tablas tuyas.",
+    "RU": "По одной доске на каждое окно и дверь в радиусе, на этаже базы. Ваши доски не тратятся."
+  },
+  "UI_LXCC_barricade_wait": {
+    "EN": "You have to wait before doing it again.",
+    "ES": "Hay que esperar para volver a hacerlo.",
+    "RU": "Нужно подождать перед повтором."
+  },
+  "UI_LXCC_bills": {
+    "EN": "%1 bills",
+    "ES": "%1 billetes",
+    "RU": "купюр: %1"
+  },
+  "UI_LXCC_deposit_tip": {
+    "EN": "Each bill is worth $%1 in the market. Cash cannot be withdrawn.",
+    "ES": "Cada billete vale $%1 en el mercado. Después no se puede retirar.",
+    "RU": "Каждая купюра стоит $%1 на рынке. Снять деньги нельзя."
+  },
+  "UI_LXCC_goods": {
+    "EN": "$%1   stock %2",
+    "ES": "$%1   quedan %2",
+    "RU": "$%1   в наличии %2"
+  },
+  "UI_LXCC_goods_mine": {
+    "EN": "you have %1",
+    "ES": "tenés %1",
+    "RU": "у вас %1"
+  },
+  "UI_LXCC_goods_tip": {
+    "EN": "Selling one pays $%1.",
+    "ES": "Vender uno te da $%1.",
+    "RU": "Продажа одного даёт $%1."
+  },
+  "UI_LXCC_goods_sale": {
+    "EN": "On sale today: %1%% off.",
+    "ES": "Oferta de hoy: %1%% menos.",
+    "RU": "Сегодня скидка %1%%."
+  },
+  "UI_LXCC_trade_to": {
+    "EN": "Give to",
+    "ES": "Dárselo a",
+    "RU": "Кому"
+  },
+  "UI_LXCC_trade_tip": {
+    "EN": "The item goes straight to the other player. You have to be within 30 tiles.",
+    "ES": "El objeto pasa directo al otro jugador. Tienen que estar a 30 casillas o menos.",
+    "RU": "Предмет сразу переходит другому игроку. Нужно быть не дальше 30 клеток."
+  },
+  "UI_LXCC_trade_alone": {
+    "EN": "There is nobody else on this screen.",
+    "ES": "No hay nadie más en esta pantalla.",
+    "RU": "На этом экране больше никого нет."
+  },
+  "UI_LXCC_trade_alone2": {
+    "EN": "With a second player you can pass items here.",
+    "ES": "Con un segundo jugador, acá se pasan objetos.",
+    "RU": "Со вторым игроком здесь можно передавать вещи."
+  },
+  "UI_LXCC_points_how": {
+    "EN": "Points are earned by finishing contracts.",
+    "ES": "Los puntos se ganan cumpliendo contratos.",
+    "RU": "Очки дают за выполненные контракты."
+  },
+  "UI_LXCC_sys_follow": {
+    "EN": "They stay near you, regroup after a fight and catch up if left behind.",
+    "ES": "Se quedan cerca tuyo, se reagrupan después de pelear y te alcanzan si quedan lejos.",
+    "RU": "Держатся рядом, собираются после боя и догоняют, если отстали."
+  },
+  "UI_LXCC_sys_protect": {
+    "EN": "They attack zombies and hostile bandits that come near you or the squad.",
+    "ES": "Atacan a los zombis y bandidos hostiles que se acercan a vos o a la cuadrilla.",
+    "RU": "Атакуют зомби и враждебных бандитов, которые приближаются к вам или отряду."
+  },
+  "UI_LXCC_sys_heal": {
+    "EN": "They use bandages and medicine they carry, on you and on themselves.",
+    "ES": "Usan las vendas y medicinas que llevan, con vos y con ellos mismos.",
+    "RU": "Используют свои бинты и лекарства для вас и для себя."
+  },
+  "UI_LXCC_sys_loot": {
+    "EN": "They take useful things from nearby furniture: medicine, ammo, weapons, food, tools.",
+    "ES": "Juntan lo útil de los muebles cercanos: medicinas, munición, armas, comida, herramientas.",
+    "RU": "Берут полезное из мебели рядом: лекарства, патроны, оружие, еду, инструменты."
+  },
+  "UI_LXCC_sys_ammo": {
+    "EN": "Whoever has spare ammo shares it with whoever runs out.",
+    "ES": "El que tiene munición de sobra le pasa al que se queda sin.",
+    "RU": "У кого лишние патроны, делится с тем, у кого они кончились."
+  },
+  "UI_LXCC_sys_vehicle": {
+    "EN": "They get in your car if there is a seat, and leave room for the other players.",
+    "ES": "Suben a tu auto si hay asiento, y dejan lugar para los otros jugadores.",
+    "RU": "Садятся в вашу машину, если есть место, и оставляют места другим игрокам."
+  },
+  "UI_LXCC_help": {
+    "EN": "CONTROLS",
+    "ES": "BOTONES",
+    "RU": "УПРАВЛЕНИЕ"
+  },
+  "UI_LXCC_help_pad": {
+    "EN": "D-pad: move and change. A: choose. B: back. X and Y: what the bottom line says. LB and RB: tabs. The wheel is inside the gestures wheel, D-pad down.",
+    "ES": "Cruceta: moverse y cambiar. A: elegir. B: volver. X e Y: lo que dice el renglón de abajo. LB y RB: solapas. La rueda está dentro de la de gestos, cruceta abajo.",
+    "RU": "Крестовина: перемещение и изменение. A: выбрать. B: назад. X и Y: см. нижнюю строку. LB и RB: вкладки. Колесо внутри колеса жестов, крестовина вниз."
+  },
+  "UI_LXCC_help_keys": {
+    "EN": "%1 opens the wheel, also inside the gestures wheel (Q). In the window: click to choose, arrows to change, right click for the second action.",
+    "ES": "%1 abre la rueda, que también está dentro de la de gestos (Q). En la ventana: clic para elegir, flechas para cambiar, clic derecho para la otra acción.",
+    "RU": "%1 открывает колесо, оно есть и в колесе жестов (Q). В окне: клик выбирает, стрелки меняют, правый клик: второе действие."
+  },
+  "UI_LXCC_wheel_window": {
+    "EN": "Squad window",
+    "ES": "Ventana de la cuadrilla",
+    "RU": "Окно отряда"
+  },
+  "UI_LXCC_wheel_recruit": {
+    "EN": "Recruit the closest",
+    "ES": "Reclutar al más cercano",
+    "RU": "Нанять ближайшего"
+  },
+  "UI_LXCC_wheel_one_stay": {
+    "EN": "%1, stay here",
+    "ES": "%1, quedate acá",
+    "RU": "%1, стой здесь"
+  },
+  "UI_LXCC_wheel_one_follow": {
+    "EN": "%1, follow me",
+    "ES": "%1, seguime",
+    "RU": "%1, за мной"
+  },
+  "UI_LXCC_wheel_follow": {
+    "EN": "Everybody follow me",
+    "ES": "Que me sigan todos",
+    "RU": "Все за мной"
+  },
+  "UI_LXCC_wheel_stay": {
+    "EN": "Everybody stay here",
+    "ES": "Que se queden todos acá",
+    "RU": "Всем стоять здесь"
+  },
+  "UI_LXCC_wheel_choose": {
+    "EN": "Choose a recruit",
+    "ES": "Elegir recluta",
+    "RU": "Выбрать рекрута"
+  },
+  "UI_LXCC_wheel_post": {
+    "EN": "%1, guard this spot",
+    "ES": "%1, cuidá este lugar",
+    "RU": "%1, охраняй это место"
+  },
+  "UI_LXCC_wheel_items": {
+    "EN": "Items of %1",
+    "ES": "Cosas de %1",
+    "RU": "Вещи: %1"
+  }
+}

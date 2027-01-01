@@ -1,0 +1,15 @@
+name=LX Companion Command Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_CompanionCommand
+author=litoxperaloca
+description=[EN] Companion Command for two or more players on one PC, with a controller each. Every player has their own squad, orders, contracts and window, inside their half of the screen. The command window, the order wheel and the nickname keyboard work with a controller. Base and market money can be shared. Also fixes recruits that went deaf to orders after you travelled, guns lost in melee mode, recruits running across the map to rescue you, contracts that vanished and items that stayed in your hand after giving them. Does about 97% less work per frame. Nothing of Companion Command is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Companion Command para dos o más jugadores en la misma PC, con un mando cada uno. Cada jugador tiene su cuadrilla, sus órdenes, sus contratos y su ventana, dentro de su parte de la pantalla. La ventana, la rueda de órdenes y el teclado para el apodo andan con mando. La base y el dinero del mercado se pueden compartir. También arregla los reclutas que dejaban de obedecer después de un viaje, las armas perdidas en modo cuerpo a cuerpo, los que cruzaban el mapa para rescatarte, los contratos que desaparecían y los objetos que quedaban en tu mano después de darlos. Hace cerca de 97 % menos trabajo por cuadro. No se redistribuye nada de Companion Command: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Debe cargar DESPUÉS.
+description=<LINE>
+description=[RU] Companion Command для двух и более игроков на одном ПК, у каждого свой геймпад. У каждого игрока свой отряд, приказы, контракты и окно на своей части экрана. Окно, колесо приказов и клавиатура для прозвища работают с геймпада. Базу и деньги рынка можно сделать общими. Должен загружаться ПОСЛЕ оригинала.
+modversion=0.1.0
+versionMin=42.23
+poster=poster.png
+icon=icon.png
+url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_CompanionCommand
+require=\CompanionCommand,\LX_BanditsSplit
+loadModAfter=\CompanionCommand,\LX_BanditsSplit

@@ -1,0 +1,64 @@
+version=1
+id=
+title=LX Companion Command Split-Screen + Gamepad [B42]
+description=[h1]LX Companion Command Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op and controller support for Companion Command in Project Zomboid Build 42 (B42).
+description=Every player on the same PC leads their own squad of survivors.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]One squad each[/b] - Recruits, orders, contracts, skill points and map marks belong to each player. In the original everything belongs to player 1.
+description=[*][b]A window that fits your half[/b] - The same eight tabs, entirely with a controller or with the mouse.
+description=[*][b]Order wheel[/b] - Inside the emote wheel: recruit, stay, follow, guard, items.
+description=[*][b]Shared base and market money[/b] - They belong to the save and survive a death. Can be turned off.
+description=[*][b]Recruits keep listening[/b] - After you travelled they stayed deaf to orders, and lost their guns in melee mode.
+description=[*][b]Stay means stay[/b] - They defend their spot and no longer cross the map because of a zombie upstairs.
+description=[*][b]Contracts you can finish or drop[/b] - Accepted ones no longer vanish, and items in your backpack count.
+description=[*][b]Light[/b] - About 97% less work per frame in our test with six recruits and 250 zombies.
+description=[*][b]None of Companion Command's code is redistributed[/b] - Its files are read from your installed copy and patched in memory.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3782736756]Companion Command[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789686109]PZPlus[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits 2[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3831311369]LX Bandits Split-Screen Fix[/url].
+description=[b]Load it AFTER[/b] all of them.
+description=[b]Controller:[/b] hold D-pad down, choose Companion Command with the right stick and release. Keyboard: F9.
+description=[b]Settings:[/b] Options > Mods > LX Companion Command.
+description=[b]First release:[/b] so far tested outside the game, with its Lua engine and two simulated controllers. Please report problems on GitHub.
+description=[b]License:[/b] CC0 1.0 - public domain.
+description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_CompanionCommand]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Companion Command en pantalla dividida (splitscreen, pantalla partida, coop local de sillón) y con mando, para Project Zomboid Build 42 (B42).
+description=Cada jugador de la misma PC manda su propia cuadrilla de sobrevivientes.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Una cuadrilla cada uno[/b] - Reclutas, órdenes, contratos, puntos y marcas del mapa son de cada jugador. En el original todo es del jugador 1.
+description=[*][b]Una ventana que entra en tu mitad[/b] - Las mismas ocho solapas, enteras con mando o con mouse.
+description=[*][b]Rueda de órdenes[/b] - Dentro de la de gestos: reclutar, quedarse, seguir, hacer guardia, pasar cosas.
+description=[*][b]Base y dinero compartidos[/b] - Son de la partida y sobreviven a una muerte. Se puede apagar.
+description=[*][b]Los reclutas siguen escuchando[/b] - Después de un viaje quedaban sordos a las órdenes, y perdían las armas en cuerpo a cuerpo.
+description=[*][b]Quedarse es quedarse[/b] - Defienden su lugar y ya no cruzan el mapa por un zombi del piso de arriba.
+description=[*][b]Contratos que se terminan o se dejan[/b] - Los aceptados ya no desaparecen, y lo de la mochila cuenta.
+description=[*][b]Liviano[/b] - Cerca de 97 % menos trabajo por cuadro en nuestra prueba con seis reclutas y 250 zombis.
+description=[*][b]No se redistribuye el código de Companion Command[/b] - Sus archivos se leen de tu copia instalada y se parchean en memoria.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3782736756]Companion Command[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789686109]PZPlus[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits 2[/url] y [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3831311369]LX Bandits Split-Screen Fix[/url].
+description=[b]Cargá este DESPUÉS de[/b] todos ellos.
+description=[b]Con mando:[/b] mantené la cruceta abajo, marcá Companion Command con el stick derecho y soltá. Con teclado: F9.
+description=[b]Opciones:[/b] Opciones > Mods > LX Companion Command.
+description=[b]Primera versión:[/b] por ahora probada fuera del juego, con su motor de Lua y dos mandos simulados. Si algo anda mal, avisá en GitHub.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público.
+description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_CompanionCommand]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Companion Command для разделённого экрана (splitscreen, локальный кооп) и геймпадов в Project Zomboid Build 42 (B42). У каждого игрока свой отряд, окно и контракты.
+description=[b]Требует:[/b] Companion Command, PZPlus, Bandits 2 и LX Bandits Split-Screen Fix. [b]Загружать ПОСЛЕ[/b] них.
+description=[b]Геймпад:[/b] удерживайте крестовину вниз и выберите Companion Command. Клавиатура: F9.
+description=[b]Первая версия:[/b] проверена пока вне игры. Об ошибках пишите на [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_CompanionCommand]GitHub[/url].
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+description=[b]More LX mods for split-screen / Más mods LX / Ещё моды LX:[/b] [url=https://steamcommunity.com/id/litoxperaloca/myworkshopfiles/?appid=108600]Steam Workshop[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public
